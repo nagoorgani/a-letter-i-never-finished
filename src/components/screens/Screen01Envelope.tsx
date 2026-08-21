@@ -28,7 +28,7 @@ export const Screen01Envelope: React.FC<Screen01EnvelopeProps> = ({
           className="mb-8"
         >
           <div className="text-xs uppercase tracking-[0.35em] text-[#d4af37] font-sans-clean font-medium mb-2">
-            Private Anniversary Letter
+            Anniversary Letter
           </div>
           <h1 className="text-2xl sm:text-3xl md:text-4xl font-serif-title tracking-wider text-[#eae3d9]">
             Nagoorgani <span className="text-[#d4af37] text-xl sm:text-2xl font-sans font-light mx-2">→</span> Ayeesha
